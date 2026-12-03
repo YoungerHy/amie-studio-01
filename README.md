@@ -5,6 +5,8 @@
 **下载：** [amie-studio-v1.5.0-win64.zip](https://github.com/YoungerHy/amie-studio-01/releases/download/v1.5.0/amie-studio-v1.5.0-win64.zip)（59 MB）
 Windows 10/11 64 位，解压即用，不用装 Python，ffmpeg 已内置。
 
+**备用下载：** [蓝奏云](https://wwapl.lanzout.com/imlBu4icdu8b)（免登录，提取码 hp8m）
+
 ## 六个页面
 
 1. **软件资料**：软件名、一句话定位、功能列表，后面全从这儿取
